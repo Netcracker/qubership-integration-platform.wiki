@@ -80,7 +80,7 @@ These features simplify integration maintenance while adhering to best practices
 
 ### Creation Chain
 
-A **chain** is an integration workflow composed of modules, which can be based on Apache Camel or custom-built components. Every chain must start with a **trigger** (e.g., HTTP request, Kafka message, or scheduled task). After configuring a chain, it must be deployed to at least one **Engine Domain** (see [[Engine Domain documentation]] for details).
+A **chain** is an integration workflow composed of modules, which can be based on Apache Camel or custom-built components. Every chain must start with a **trigger** (e.g., HTTP request, Kafka message, or scheduled task). After configuring a chain, it must be deployed to at least one **Engine Domain**.
 
 **Key Features**:
 
