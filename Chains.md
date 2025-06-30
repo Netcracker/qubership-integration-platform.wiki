@@ -1,4 +1,4 @@
-A **chain** is an integration workflow composed of modules, which can be based on Apache Camel or custom-built components. Every chain must start with a **trigger** (e.g., HTTP request, Kafka message, or scheduled task). After configuring a chain, it can be deployed to one or several **Engine Domains** (see [[Engine Domain documentation]] for details).
+A **chain** is an integration workflow composed of modules, which can be based on Apache Camel or custom-built components. Every chain must start with a **trigger** (e.g., HTTP request, Kafka message, or scheduled task). After configuring a chain, it can be deployed to one or several **Engine Domains**.
 
 **Key Features**:
 
