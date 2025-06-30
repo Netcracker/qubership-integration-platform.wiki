@@ -1,11 +1,11 @@
-A **chain** is an integration workflow composed of modules, which can be based on Apache Camel or custom-built components. Every chain must start with a **trigger** (e.g., HTTP request, Kafka message, or scheduled task). After configuring a chain, it must be deployed to at least one **Engine Domain**.
+A **chain** is an integration workflow composed of modules, which can be based on Apache Camel or custom-built components. Every chain must start with a **trigger** (e.g., HTTP request, Kafka message, or scheduled task). After configuring a chain, it can be deployed to one or several **Engine Domains** (see [[Engine Domain documentation]] for details).
 
 **Key Features**:
 
 1. **Integration Flexibility**:  
     Since Apache Camel supports most Enterprise Integration Patterns (EIP), QIP inherits this capability. For example, routing, filtering, or messaging patterns can be implemented using Camel’s extensive component library. For more details on EIPs, visit: [EIP](https://camel.apache.org/components/4.8.x/eips/enterprise-integration-patterns.html).
 2. **Organizational Convenience**:  
-    Chains can be grouped into **folders** for better organization. Users can deploy either an entire folder or individual chains with a single click. This simplifies management of complex workflows.
+    Chains can be grouped into **folders** for better organization. This simplifies management of complex workflows.
 3. **Reusable Workflows**:  
     A powerful feature allows one chain to call another. This avoids redundancy when the same logic (e.g., authentication or data validation) is needed across multiple workflows. Simply create a reusable chain and reference it in other configurations.
 4. **Lifecycle Management**:  
@@ -110,4 +110,6 @@ These elements are dragged into the **graph view** and connected to form the des
 
 ### **Deploying the Chain**
 
-Once the chain has been built and configured, it can be deployed using the corresponding button in the action menu located at the bottom of the interface. This initiates the deployment process, making the chain operational within the designated Engine Domain.
+Before deploying a chain, you **must create a snapshot** to save its current configuration. This ensures version consistency and allows rollback to a stable state if issues arise during deployment.
+
+For detailed instructions on snapshot creation and management, navigate to the **Snapshot page**. This section provides tools for generating and restoring snapshots, ensuring reliable chain lifecycle management.
